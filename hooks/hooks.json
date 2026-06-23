@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"from pathlib import Path; p=Path('wiki/hot.md'); print(p.read_text(encoding='utf-8')[:12000] if p.is_file() and Path('.codex-obsidian.json').is_file() else '')\"",
+            "timeout": 10,
+            "statusMessage": "Loading Obsidian hot context"
+          }
+        ]
+      }
+    ],
+    "PostCompact": [
+      {
+        "matcher": "manual|auto",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"from pathlib import Path; p=Path('wiki/hot.md'); print(p.read_text(encoding='utf-8')[:12000] if p.is_file() and Path('.codex-obsidian.json').is_file() else '')\"",
+            "timeout": 10,
+            "statusMessage": "Restoring Obsidian hot context"
+          }
+        ]
+      }
+    ]
+  }
+}

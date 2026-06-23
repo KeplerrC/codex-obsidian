@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Second Brain"
+  short_description: "Build a safe, source-grounded Obsidian knowledge base"
+  default_prompt: "Use $obsidian-second-brain to initialize this folder as an Obsidian second brain."

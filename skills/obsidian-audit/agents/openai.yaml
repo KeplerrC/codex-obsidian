@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Audit"
+  short_description: "Find broken links, weak provenance, and stale notes"
+  default_prompt: "Use $obsidian-audit to inspect this Obsidian Vault and propose safe repairs."

@@ -1,0 +1,36 @@
+{
+  "name": "codex-obsidian",
+  "version": "0.1.0",
+  "description": "Build and maintain a source-grounded Obsidian second brain with Codex.",
+  "author": {
+    "name": "Codex Obsidian Contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "obsidian",
+    "second-brain",
+    "knowledge-base",
+    "markdown",
+    "pkm",
+    "llm-wiki"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Obsidian",
+    "shortDescription": "A source-grounded Obsidian second brain",
+    "longDescription": "Initialize, ingest, query, and audit an Obsidian vault using a safe LLM Wiki workflow. Raw sources remain immutable, generated knowledge carries provenance, and all changes stay reviewable as plain Markdown.",
+    "developerName": "Codex Obsidian Contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Search"
+    ],
+    "defaultPrompt": [
+      "Set up this folder as a safe Obsidian second brain.",
+      "Ingest the files in my Obsidian inbox.",
+      "Audit this vault for stale, orphaned, or unsupported notes."
+    ],
+    "brandColor": "#7C3AED"
+  }
+}
